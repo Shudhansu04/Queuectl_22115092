@@ -7,7 +7,7 @@ This project is intentionally built from scratch to demonstrate core backend eng
 ---
 
 ## Demo Video
-[Link](https://drive.google.com/file/d/1WjP9irpaZkfHltCz1pm_SAnQNQthPElH/view?usp=drive_link)
+[Link](https://drive.google.com/file/d/1y978d4v6q3O12P4tcqS7bYQbwP-hLsJZ/view?usp=sharing)
 
 ---
 
