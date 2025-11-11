@@ -7,9 +7,7 @@ This project is intentionally built from scratch to demonstrate core backend eng
 ---
 
 ## Demo Video
-(Insert link to your recorded demonstration)
-Example:
-https://drive.google.com/your-demo-video-link-here
+[Link](https://drive.google.com/file/d/1WjP9irpaZkfHltCz1pm_SAnQNQthPElH/view?usp=drive_link)
 
 ---
 
